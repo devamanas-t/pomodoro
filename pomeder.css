@@ -1,0 +1,75 @@
+body{
+    /* background image here  */
+    background-image:url(cat-watching-snowy-scene.jpg);
+    background-size:cover;
+    margin:0;
+    padding:0;
+    
+}
+
+.MainBox{
+    /* flex box */
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    height:100vh;
+    width:100vw;
+    gap:20px;
+    
+}
+.Button{
+    /* flex box for inner gaps */
+    display:flex;
+    gap:40px;
+    flex-direction:row;
+}
+.Button-css{
+    /* button costizing for all  */
+    padding:10px 40px 10px 40px;
+    border:none;
+    border-radius:15px;
+    background-color:#904e39;
+    color:#fae6b7;
+    font-size:20px;
+    cursor:pointer;
+    font-family:monospace;
+    transition:transform 0.3s;
+}
+.Button-css:hover{
+    /* hovering for all  */
+    background-color:#fae6b7;
+    color:#904e39;
+    
+}
+#Start:hover{
+    transform:scale(1.1);
+    box-shadow: 0 4px 6px -1px #904e39, 0 2px 4px -2px #904e39;
+
+
+}
+#Pause:hover{
+    transform:scale(1.1);
+    box-shadow: 0 4px 6px -1px #904e39, 0 2px 4px -2px #904e39;
+}
+#Break:hover{
+    transform:scale(1.1);
+    box-shadow: 0 4px 6px -1px #904e39, 0 2px 4px -2px #904e39;
+}
+#timer{
+    font-size:9rem;
+    font-weight:600;
+    color:#904e39;
+    font-family:monospace;
+    padding:0;
+    margin:0;
+
+}
+#pomodoro{
+    margin-top:20px;
+    padding:10px 25px;
+}
+#pomodoro:hover{
+    transform:scale(1.1);
+    box-shadow: 0 4px 6px -1px #904e39, 0 2px 4px -2px #904e39;
+}
